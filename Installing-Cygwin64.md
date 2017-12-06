@@ -10,3 +10,5 @@
 3 - Run install apt-cyg /bin
 
 ### Install AsciidocFX
+
+https://github.com/asciidocfx/AsciidocFX/releases/download/v1.5.6/AsciidocFX_Windows.exe[AsciidocFX] +
