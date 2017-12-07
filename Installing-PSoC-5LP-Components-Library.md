@@ -1,29 +1,28 @@
-# Create the PSoC_5LP directory
+## Create the PSoC_5LP directory
 
 ....
 $: mkdir -p ~/projects/P5LP/ComponentsDev
 $: cd projects/P5LP/ComponentsDev
 ....
 
-# Initialise the repositories for PSoC_5LP Components
+## Initialise the repositories for PSoC_5LP Components
 
 ....
 $: repo init -u https://github.com/noeldiviney/P5LP_Comp_repo
 ....
 
-# Download the PSoC_5LP Component Libraries
+## Download the PSoC_5LP Component Libraries
 
 ....
 $: repo sync
 ....
 
-once this has completed you should have PSoC_5LP Component Libraries in
-place
+* once this has completed you should have PSoC_5LP Component Libraries in place
 
 
 image::images/ComponentLibs.gif[Component Libs]
 
-# Configure PSoC Creator to add the CDC Component libraries
+## Configure PSoC Creator to add the CDC Component libraries
 
 * Launch PSoC Creator
 * select "Tools->Options"
@@ -42,7 +41,7 @@ image::images/DefaultDependencies.gif[Default Dependencies]
 
 * When finished press "Ok" to close the dialog
 
-# Create "Empty Schematic" project
+## Create "Empty Schematic" project
 
 * Use "File->New->Project" to launch the "Create Project" dialog
 * Select "Target device"
@@ -56,11 +55,11 @@ image::images/DefaultDependencies.gif[Default Dependencies]
 
 image::images/CDC_Catalog.gif[Component Catalog]
 
-# Editing the Components in ~projects/P5LP/ComponentsDev
+#* Editing the Components in ~projects/P5LP/ComponentsDev
 
-After using "Repo sync" to fetch all the librarys
-"Git status" shows that they are detached which means they are unsuitable for git add, git commit etc
-To get around this it is necessary to use the following  Git commands.
+* After using "Repo sync" to fetch all the librarys +
+ "Git status" shows that they are detached which means they are unsuitable for git add, git commit etc +
+ To get around this it is necessary to use the following  Git commands.
 
 ....
 $: git checkout master   or whatever branch one wishes to use
