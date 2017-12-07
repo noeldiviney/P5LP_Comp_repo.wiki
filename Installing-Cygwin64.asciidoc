@@ -1,12 +1,12 @@
 # Installing Cygwin64 and Tools
 
-[Cygwin Install HOWTO](http://www.mcclean-cooper.com/valentino/cygwin_install/)
+1. Download the latest setup-x86_64.exe from https://cygwin.com/install.html[here]
 
-1. make sure you have the latest installer - setup-x86_64.exe, 
-if not, dowload the latest [here](https://cygwin.com/install.html)
-2. run the exe file you downloaded
+2. You can see a Cygwin Install HOWTO http://www.mcclean-cooper.com/valentino/cygwin_install/[here]
 
-. Installation Process Walkthrough
+3. run the setup-x86_64.exe file you downloaded
+
+4. A suggested Installation Process Walkthrough is as follows
 |===
 |Available Options |Selection 
 
@@ -29,12 +29,30 @@ if not, dowload the latest [here](https://cygwin.com/install.html)
 |ftp://ucmirror.canterbury.ac.nz (in my case)
 |===
 
-### Install "apt_cyg"
-1 - Make sure lynx is installed
+5. Install the "Base Defaults" to get started
 
-2 - Run lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg
+## Now Install cygwin wget
+Run setup-x86_64.exe and select "Category" view +
+Enter wget in the "Search" box +
+Select wget and its dependencies and then +
+Hit "next" to complete the installation
+ 
+## Use wget to Install "apt_cyg"
+* Launch cygwin terminal
 
-3 - Run install apt-cyg /bin
+....
+$ wget https://raw.githubusercontent.com/transcode-open/apt-cyg/master/apt-cyg
+$ chmod +x apt-cyg
+$ mv apt-cyg /usr/local/bin
+....
+
+* Now use apt-cyg to install nano, git and other programs as required
+
+....
+$ apt-cyg install nano
+$ apt-cyg install git
+$ apt-cyg install ca-certificates
+....
 
 ### Install AsciidocFX
 
