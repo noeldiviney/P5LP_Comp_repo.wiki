@@ -1,12 +1,9 @@
 # Installing Cygwin64 and Tools
 
-1. Download the latest setup-x86_64.exe from https://cygwin.com/install.html[here]
-
-2. You can see a Cygwin Install HOWTO http://www.mcclean-cooper.com/valentino/cygwin_install/[here]
-
-3. run the setup-x86_64.exe file you downloaded
-
-4. A suggested Installation Process Walkthrough is as follows
+* Download the latest setup-x86_64.exe from https://cygwin.com/install.html[here]
+* You can see a Cygwin Install HOWTO http://www.mcclean-cooper.com/valentino/cygwin_install/[here]
+* run the setup-x86_64.exe file you downloaded
+* A suggested Installation Process Walkthrough is as follows
 |===
 |Available Options |Selection 
 
@@ -29,13 +26,13 @@
 |ftp://ucmirror.canterbury.ac.nz (in my case)
 |===
 
-5. Install the "Base Defaults" to get started
+* Install the "Base Defaults" to get started
 
 ## Now Install cygwin wget
-Run setup-x86_64.exe and select "Category" view +
-Enter wget in the "Search" box +
-Select wget and its dependencies and then +
-Hit "next" to complete the installation
+* Run setup-x86_64.exe and select "Category" view +
+* Enter wget in the "Search" box +
+* Select wget and its dependencies and then +
+* Hit "next" to complete the installation
  
 ## Use wget to Install "apt_cyg"
 * Launch cygwin terminal
@@ -89,4 +86,8 @@ $ unzip AsciidocFX_Windows.zip
 ....
 $ asciidocfx file.adoc
 ....
+
+## Install "Google repo"
+
+## We are now "good to go"
 
