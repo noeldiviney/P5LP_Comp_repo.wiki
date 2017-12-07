@@ -76,8 +76,8 @@ $ unzip AsciidocFX_Windows.zip
  
 ....
  #!/bin/sh 
- exec_path="/opt/dev/editor/AsciidocFX/AsciidocFx"
- exec $exec_path "$@"
+FILE=`cygpath -a -w $1`
+"/home/noel/bin/editor/AsciidocFX/AsciidocFX.exe" "$FILE"
 ....
 * Save as "asciidocfx"
 
