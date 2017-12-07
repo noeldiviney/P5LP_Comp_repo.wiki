@@ -54,7 +54,7 @@ $ apt-cyg install git
 $ apt-cyg install ca-certificates
 ....
 
-### Install AsciidocFX
+## Install AsciidocFX
 * Launch cygwin64 +
 * Create ~/bin directory to hold our Windows .exe files
 ....
@@ -70,9 +70,23 @@ $ apt-cyg install unzip
 $ wget https://github.com/asciidocfx/AsciidocFX/releases/download/v1.5.6/AsciidocFX_Windows.zip
 $ unzip AsciidocFX_Windows.zip
 ....
-* Create Windows Desktop Shortcut +
- Using Windows Explorer navigate to cygwin64\homee\"you"\bin\AsciidocFX +
- Right click on "AsciidocFX.exe" and select "Send to->Desktop(Create Shortcut)
+## Create Windows Desktop Shortcut +
+* Using Windows Explorer navigate to cygwin64\homee\"you"\bin\AsciidocFX
+* Right click on "AsciidocFX.exe" and select "Send to->Desktop(Create Shortcut)"
 
+## Create Script to launch AsciidocFX from the cygwin command line
+* Launch your favourite Editor and input the following
+ 
+....
+ #!/bin/sh 
+ exec_path="/opt/dev/editor/AsciidocFX/AsciidocFx"
+ exec $exec_path "$@"
+....
+* Save as "asciidocfx"
 
-[AsciidocFX](https://github.com/asciidocfx/AsciidocFX/releases/download/v1.5.6/AsciidocFX_Windows.exe)
+## Launching AsciidocFX from Command line
+* Use the following command
+....
+$ asciidocfx file.adoc
+....
+
