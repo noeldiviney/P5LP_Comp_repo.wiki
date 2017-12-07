@@ -79,6 +79,7 @@ $ unzip AsciidocFX_Windows.zip
 FILE=`cygpath -a -w $1`
 "/home/noel/bin/editor/AsciidocFX/AsciidocFX.exe" "$FILE"
 ....
+* Don't forget to change "/home/noel/bin" to that of your "path"
 * Save as "asciidocfx"
 
 ## Launching AsciidocFX from Command line
