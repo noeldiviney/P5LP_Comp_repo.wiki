@@ -89,6 +89,14 @@ $ asciidocfx file.adoc
 ....
 
 ## Install "Google repo"
+* Use "curl" to download and install "repo" into "~/bin/repo"
+....
+$: mkdir ~/bin
+$: curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
+$: chmod a+x ~/bin/repo 
+....
 
+Edit ~/.bash_profile and uncomment lines 32, 33 and 34 to add ~/bin to
+PATH
 ## We are now "good to go"
 
