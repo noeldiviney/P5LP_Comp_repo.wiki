@@ -1,0 +1,77 @@
+## Create the PSoC_5LP Test directory
+
+....
+$: mkdir -p ~/projects/P5LP/ComponentsTest
+$: cd projects/P5LP/ComponentsTest
+....
+
+
+## Initialise the ComponentsTest directory
+
+....
+$: repo init -u https://github.com/noeldiviney/P5LP_CompTest_repo
+....
+
+## Download the P5LP Component Test Projects
+
+....
+$: repo sync
+....
+
+* once this has completed you should have P5LP Component Test Projects in place
+
+
+image::images/ComponentTests.gif[Component Tests]
+
+## Configure PSoC Creator to add the CDC Component libraries
+
+* Launch PSoC Creator
+* select "Tools->Options"
+* Setup the "Options"  dialog as per the following image
+
+image::images/OptionsDialog.gif[Options Dialog]
+
+* Ensure that "Projects Location" shows ~\projects\P5LP\ComponentsTest"
+* Now select "Project Management->Default Dependencies"
+* Navigate to "~\projects\P5LP\ComponentsDev"
+* Use the "New Entry" button to find and "open" each Libratiy's .cyprj file
+
+## When finished the "Project Management->Default Dependencies" dialog should look like the following
+
+image::images/DefaultDependencies.gif[Default Dependencies]
+
+* When finished press "Ok" to close the dialog
+
+## Create "Empty Schematic" project
+
+* Use "File->New->Project" to launch the "Create Project" dialog
+* Select "Target device"
+* Select "PSoC 5LP" and "CY8C5888LTQ-LP097"   and  "next" btn
+* Select "Empty Schematic" and "next" btn
+* Select "Finish" btn to launch the new project
+* In "Project Explorer" Window double click on the "TopDesign.cysch"
+* In the "Component Catalog" window on the right select "CDC" tab
+
+## The "Component Catalog" tree should look like
+
+image::images/CDC_Catalog.gif[Component Catalog]
+
+## Developing Projects in ~projects/P5LP/ComponentsTest
+
+* I will use "P5LP_CharLCD_I2C" as an example
+
+* To prepare for Git it is neccessdary to check out a branch 
+
+....
+$: git checkout master   or whatever branch one wishes to use
+....
+ 
+* Use "File->Open->Project Workspace" to launch the "Open" dialog
+* Navigate to and then "open" "P5LP_CharLCD_I2C.cywrk"
+* perform any development and Testing
+
+## When done use "git commit -a" and "git push" to save the work
+....
+$: git commit -a
+$: git push https://github.com/noeldiviney/P5LP_CharLCD_I2C.git  (in my case)
+....
