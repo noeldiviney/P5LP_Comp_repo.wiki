@@ -4,8 +4,8 @@
 
 
 
-    make sure you have the latest installer - setup-x86_64.exe, if not, dowload the latest here cygwin.com
-    run the exe file you downloaded
+ make sure you have the latest installer - setup-x86_64.exe, if not, dowload the latest here cygwin.com
+ run the exe file you downloaded
     Installation process definitions (walk-through):
         install from internet
         Root Directory (if you had previous installation, keep the same path)
