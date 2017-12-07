@@ -6,7 +6,7 @@
 if not, dowload the latest [here](https://cygwin.com/install.html)
 2. run the exe file you downloaded
 3. Installation process definitions (walk-through):
-    a. install from internet
+   install from internet
     b. Root Directory (if you had previous installation, keep the same path)
     c. All Users (Recommended)
         Local Package Directory (if you had previous installation, keep the same path)
