@@ -5,16 +5,37 @@
 1. make sure you have the latest installer - setup-x86_64.exe, 
 if not, dowload the latest [here](https://cygwin.com/install.html)
 2. run the exe file you downloaded
-3. Installation process definitions (walk-through):
-   install from internet
-    b. Root Directory (if you had previous installation, keep the same path)
-    c. All Users (Recommended)
-*         Local Package Directory (if you had previous installation, keep the same path)
-        choose connection type - usually 'direct'
-        choose download site
-        at this stage it will download a setup package
-        choose additional packages by clicking 'View' drop-down as 'Not installed'
-        'Search' text-box type 'wget'
+3. Installation process definitions (walk-through) +
+
+
+.Table Title
+|===
+|Name of Column 1 |Name of Column 2 |Name of Column 3 
+
+|Cell in column 1, row 1
+|Cell in column 2, row 1
+|Cell in column 3, row 1
+
+|Cell in column 1, row 2
+|Cell in column 2, row 2
+|Cell in column 3, row 2
+|===
+
+.Installation Process Definitions Walk Through
+|===
+|Choose A Download Source
+|install from internet
+
+|Select Root Install Directory
+|if you had previous installation, keep the same path
+|===
+ "Install For" [All Users (Recommended)] +
+ "Local Package Directory" (if you had previous installation, keep the same path) +
+ "Select Your Internet Connection" [direct] +
+ choose download site +
+ at this stage it will download a setup package +
+ choose additional packages by clicking 'View' drop-down as 'Not installed' +
+ 'Search' text-box type 'wget' +
         change 'skip' by clicking the icon next to it and it will display the version umber to be installed and the 'Bin' check box will be checked
         check the 'Src?' check box if you wish to get the source code as well
         click next after choosing all the new packages to be installed
