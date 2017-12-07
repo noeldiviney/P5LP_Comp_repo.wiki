@@ -2,7 +2,7 @@
 
 [Cygwin Install HOWTO](http://www.mcclean-cooper.com/valentino/cygwin_install/)
 
-* make sure you have the latest installer - setup-x86_64.exe, 
+1. make sure you have the latest installer - setup-x86_64.exe, 
 if not, dowload the latest [here](https://cygwin.com/install.html)
 
 
