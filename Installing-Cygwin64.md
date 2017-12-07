@@ -4,14 +4,11 @@
 
 1. make sure you have the latest installer - setup-x86_64.exe, 
 if not, dowload the latest [here](https://cygwin.com/install.html)
-
-
-
- run the exe file you downloaded
-    Installation process definitions (walk-through):
-        install from internet
-        Root Directory (if you had previous installation, keep the same path)
-        All Users (Recommended)
+2. run the exe file you downloaded
+3. Installation process definitions (walk-through):
+    a. install from internet
+    b. Root Directory (if you had previous installation, keep the same path)
+    c. All Users (Recommended)
         Local Package Directory (if you had previous installation, keep the same path)
         choose connection type - usually 'direct'
         choose download site
