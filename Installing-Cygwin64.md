@@ -9,7 +9,7 @@ if not, dowload the latest [here](https://cygwin.com/install.html)
    install from internet
     b. Root Directory (if you had previous installation, keep the same path)
     c. All Users (Recommended)
-        Local Package Directory (if you had previous installation, keep the same path)
+*         Local Package Directory (if you had previous installation, keep the same path)
         choose connection type - usually 'direct'
         choose download site
         at this stage it will download a setup package
